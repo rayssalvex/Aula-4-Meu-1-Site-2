@@ -1,0 +1,56 @@
+/* Reset básico */
+* {
+  margin: 0;                      /* Remove todas as margens padrão de todos os elementos. */
+  padding: 0;                     /* Remove todos os espaçamentos internos (padding) padrão. */
+  box-sizing: border-box;         /* Faz com que a largura e altura incluam também as bordas e o padding — facilita o controle de layout. */
+}
+
+body {
+  font-family: Arial, sans-serif; /* Define a fonte principal do site como Arial, ou outra sem serifa similar. */
+  background-color: #f4f4f4;      /* Define o fundo da página como um cinza bem claro. */
+  padding-top: 70px;              /* Cria um espaçamento no topo para que o conteúdo não fique escondido atrás do menu fixo. */
+}
+
+/* Menu fixo no topo */
+.menu {
+  position: fixed;                /* Fixa o menu na tela — ele não se move ao rolar a página. */
+  top: 0;                         /* Posiciona o menu encostado no topo da janela. */
+  left: 0;                        /* Posiciona o menu alinhado à esquerda. */
+  width: 100%;                    /* Faz o menu ocupar toda a largura da tela. */
+  background-color: #0077cc;      /* Define a cor de fundo do menu (um azul médio). */
+  color: white;                   /* Define a cor do texto do menu como branca. */
+  text-align: center;             /* Centraliza o conteúdo de texto dentro do menu. */
+  padding: 15px 0;                /* Adiciona espaçamento interno (15px acima e abaixo, 0 nas laterais). */
+  z-index: 1000;                  /* Coloca o menu "acima" de outros elementos na pilha de camadas. */
+}
+
+.menu nav a {
+  color: white;                   /* Define a cor dos links do menu como branca. */
+  text-decoration: none;          /* Remove o sublinhado padrão dos links. */
+  margin: 0 15px;                 /* Cria um espaço de 15px entre os links (à esquerda e à direita). */
+  font-weight: bold;              /* Deixa o texto dos links em negrito. */
+}
+
+.menu nav a:hover {
+  text-decoration: underline;     /* Quando o mouse passa sobre o link, o sublinhado aparece (efeito hover). */
+}
+
+/* Outras divs */
+.conteudo1, .conteudo2, .conteudo3 {
+  background-color: white;        /* Fundo branco para destacar o conteúdo em relação ao fundo cinza da página. */
+  border: 1px solid #ccc;         /* Adiciona uma borda cinza clara ao redor das divs. */
+  margin: 20px;                   /* Espaçamento externo de 20px entre cada bloco de conteúdo. */
+  padding: 20px;                  /* Espaçamento interno de 20px entre o conteúdo e a borda da div. */
+  border-radius: 8px;             /* Bordas levemente arredondadas (8px). */
+}
+
+/* Div posicionada 100px do topo e 50px da direita */
+.conteudo3 {
+  position: absolute;             /* Define posicionamento absoluto — a div é removida do fluxo normal da página. */
+  top: 100px;                     /* Posiciona o topo da div a 100px do topo da janela (ou do elemento pai posicionado). */
+  right: 50px;                    /* Posiciona a div a 50px da borda direita. */
+  width: 250px;                   /* Define uma largura fixa de 250px. */
+  background-color: #ffdd99;      /* Altera a cor de fundo para um tom de amarelo claro. */
+  border: 2px solid #cc9900;      /* Define uma borda mais grossa (2px) com tom dourado/âmbar. */
+}
+
